@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<head>
+<link rel="stylesheet" href="style.css">
+<html>
+<body>
+    <input type="file" id="imageInput" accept="image/*">
+    <br>
+    <input type="text" id="topText" placeholder="Texte haut">
+    <input type="text" id="bottomText" placeholder="Texte bas">
+    <br>
+    <canvas id="memeCanvas" width="500" height="500"></canvas>
+    <br>
+    <button id="downloadBtn">Télécharger le Mème</button>
+
+    <!-- Boutons d'action -->
+<button onclick="saveToGallery()">Ajouter à la Galerie</button>
+<button onclick="shareMeme()">Partager le Mème</button>
+
+<!-- Zone Galerie -->
+<h3>Ma Galerie</h3>
+<div id="gallery"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
